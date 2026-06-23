@@ -1,6 +1,6 @@
 ## sorting visualizer
 
-#### this a react based sorting visualizer
+#### This a react based sorting visualizer
 
 
 #### merge sort
